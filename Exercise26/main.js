@@ -15,14 +15,16 @@ console.log("i can't excute becouse i am synchronous so my rule is a first in fi
 //setTimeout function
 
 
-function displayUsers(){
+function displayUsers(callback){
 
   
 setTimeout(()=>{
 
     console.log("i am first")
+    
 },2000)
 }
+
 
 
   
